@@ -1,6 +1,6 @@
 # Afaq
 
-An open-source Android prayer-times application for Muslims, maintained by Muhammad Ala Mdah Mkhlf.
+An open-source Android prayer-times application for Muslims, maintained by @m7mdrex1.
 
 ## Overview
 
