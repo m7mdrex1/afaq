@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="0.4" android:scaleY="0.4" android:translateX="17.36" android:translateY="16.20">
+        <path android:pathData="M97.6,34.1 C90.2,33.0 84.8,38.2 84.8,45.4 C84.8,51.2 89.5,55.2 95.2,55.2 C100.2,55.2 103.7,52.5 105.6,48.8 C103.0,50.1 100.6,50.4 98.6,50.0 C94.0,49.1 90.8,45.6 90.8,41.5 C90.8,37.8 93.1,35.2 97.6,34.1Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="91" android:startY="33" android:endX="91" android:endY="156">
+                <item android:offset="0" android:color="#FFD4DCFF"/>
+                <item android:offset="0.28" android:color="#FFB7C7FF"/>
+                <item android:offset="0.62" android:color="#FF91A9FF"/>
+                <item android:offset="1" android:color="#FF6B86F8"/>
+            </gradient>
+        </aapt:attr>
+        </path>
+        <path android:strokeWidth="8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M50.2,152.0 V107.6 C50.2,97.3 54.1,90.4 62.0,83.9 L91.4,60.8 L121.0,84.0 C128.9,90.4 133.0,97.5 133.0,107.6 V152.0">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="linear" android:startX="91" android:startY="33" android:endX="91" android:endY="156">
+                <item android:offset="0" android:color="#FFD4DCFF"/>
+                <item android:offset="0.28" android:color="#FFB7C7FF"/>
+                <item android:offset="0.62" android:color="#FF91A9FF"/>
+                <item android:offset="1" android:color="#FF6B86F8"/>
+            </gradient>
+        </aapt:attr>
+        </path>
+        <path android:strokeWidth="8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M74.1,152.0 V136.4 C74.1,131.3 76.8,127.4 81.3,124.6 L91.8,118.2 L102.5,124.6 C107.0,127.4 109.8,131.3 109.8,136.4 V152.0">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="linear" android:startX="91" android:startY="33" android:endX="91" android:endY="156">
+                <item android:offset="0" android:color="#FFD4DCFF"/>
+                <item android:offset="0.28" android:color="#FFB7C7FF"/>
+                <item android:offset="0.62" android:color="#FF91A9FF"/>
+                <item android:offset="1" android:color="#FF6B86F8"/>
+            </gradient>
+        </aapt:attr>
+        </path>
+    </group>
+</vector>

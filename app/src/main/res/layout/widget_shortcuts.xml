@@ -1,0 +1,16 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center"
+    android:layoutDirection="ltr" android:orientation="horizontal" android:background="@drawable/widget_bg" android:padding="4dp">
+    <TextView android:id="@+id/shortcut_qibla" android:layout_width="0dp" android:layout_weight="1"
+        android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center"
+        android:drawableTop="@drawable/widget_icon_qibla" android:drawablePadding="3dp"
+        android:text="@string/nav_qibla" android:textSize="13sp" android:textColor="#F1F4FF" />
+    <TextView android:id="@+id/shortcut_tasbih" android:layout_width="0dp" android:layout_weight="1"
+        android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center"
+        android:drawableTop="@drawable/widget_icon_tasbih" android:drawablePadding="3dp"
+        android:text="@string/home_tasbih" android:textSize="13sp" android:textColor="#F1F4FF" />
+    <TextView android:id="@+id/shortcut_athkar" android:layout_width="0dp" android:layout_weight="1"
+        android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center"
+        android:drawableTop="@drawable/widget_icon_athkar" android:drawablePadding="3dp"
+        android:text="@string/nav_athkar" android:textSize="13sp" android:textColor="#F1F4FF" />
+</LinearLayout>

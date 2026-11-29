@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="top" android:orientation="horizontal">
+<LinearLayout android:id="@+id/clock_group" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.2" android:layout_marginEnd="8dp" android:orientation="vertical">
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+<TextView android:id="@+id/clock_text" style="@style/AfaqWidgetText.Clock" android:gravity="start" android:visibility="gone"/>
+<TextClock android:id="@+id/clock" style="@style/AfaqWidgetText.Clock" android:gravity="start" android:format12Hour="h:mm" android:format24Hour="HH:mm"/>
+</FrameLayout><TextView android:id="@+id/date" style="@style/AfaqWidgetText.Date" android:textAlignment="viewStart" /><TextView android:id="@+id/hijri" style="@style/AfaqWidgetText.Hijri" android:textAlignment="viewStart" android:layout_marginTop="2dp"/>
+</LinearLayout>
+<LinearLayout android:id="@+id/next_box" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:background="@drawable/widget_cell" android:gravity="center" android:padding="8dp" android:orientation="vertical">
+<TextView android:id="@+id/next_label" style="@style/AfaqWidgetText.Hijri" android:gravity="center"/><TextView android:id="@+id/countdown_text" style="@style/AfaqWidgetText.Time" android:visibility="gone"/>
+<Chronometer android:id="@+id/countdown" style="@style/AfaqWidgetText.Time" android:countDown="true" />
+<TextView android:id="@+id/next_time" style="@style/AfaqWidgetText.Date" android:gravity="center" android:textSize="10dp" android:layout_marginTop="2dp"/>
+</LinearLayout></LinearLayout>

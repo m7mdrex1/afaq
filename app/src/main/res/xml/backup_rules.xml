@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 6–11 auto-backup: settings (city, method, widget options) + prayer history.
+     Alarm schedules are rebuilt on first launch after restore, so nothing stale is restored. -->
+<full-backup-content>
+    <include domain="sharedpref" path="nur_prayer_settings.xml" />
+    <include domain="database" path="." />
+    <!-- Explicit allowlist: afaq_personal.xml is intentionally not backed up. -->
+</full-backup-content>

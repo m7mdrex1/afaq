@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/widget_bg" android:layoutDirection="ltr" android:orientation="vertical" android:padding="12dp">
+<include android:id="@+id/widget_header" layout="@layout/widget_header_side" android:layout_width="match_parent" android:layout_height="wrap_content" />
+<LinearLayout android:id="@+id/prayer_cells" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="8dp" android:orientation="vertical">
+<LinearLayout android:id="@+id/cell0" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="0dp" android:background="@drawable/widget_cell" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingTop="2dp" android:paddingBottom="2dp">
+<TextView android:id="@+id/name0" style="@style/AfaqWidgetText.Name" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="12dp" android:textAlignment="viewStart" android:gravity="start|center_vertical" android:autoSizeMinTextSize="10dp" android:autoSizeMaxTextSize="14dp" android:textSize="14dp"/>
+<TextView android:id="@+id/time0" style="@style/AfaqWidgetText.Time" android:layout_width="wrap_content" android:textSize="18dp"/>
+</LinearLayout>
+<LinearLayout android:id="@+id/cell1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="4dp" android:background="@drawable/widget_cell" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingTop="2dp" android:paddingBottom="2dp">
+<TextView android:id="@+id/name1" style="@style/AfaqWidgetText.Name" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="12dp" android:textAlignment="viewStart" android:gravity="start|center_vertical" android:autoSizeMinTextSize="10dp" android:autoSizeMaxTextSize="14dp" android:textSize="14dp"/>
+<TextView android:id="@+id/time1" style="@style/AfaqWidgetText.Time" android:layout_width="wrap_content" android:textSize="18dp"/>
+</LinearLayout>
+<LinearLayout android:id="@+id/cell2" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="4dp" android:background="@drawable/widget_cell" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingTop="2dp" android:paddingBottom="2dp">
+<TextView android:id="@+id/name2" style="@style/AfaqWidgetText.Name" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="12dp" android:textAlignment="viewStart" android:gravity="start|center_vertical" android:autoSizeMinTextSize="10dp" android:autoSizeMaxTextSize="14dp" android:textSize="14dp"/>
+<TextView android:id="@+id/time2" style="@style/AfaqWidgetText.Time" android:layout_width="wrap_content" android:textSize="18dp"/>
+</LinearLayout>
+<LinearLayout android:id="@+id/cell3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="4dp" android:background="@drawable/widget_cell" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingTop="2dp" android:paddingBottom="2dp">
+<TextView android:id="@+id/name3" style="@style/AfaqWidgetText.Name" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="12dp" android:textAlignment="viewStart" android:gravity="start|center_vertical" android:autoSizeMinTextSize="10dp" android:autoSizeMaxTextSize="14dp" android:textSize="14dp"/>
+<TextView android:id="@+id/time3" style="@style/AfaqWidgetText.Time" android:layout_width="wrap_content" android:textSize="18dp"/>
+</LinearLayout>
+<LinearLayout android:id="@+id/cell4" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="4dp" android:background="@drawable/widget_cell" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingTop="2dp" android:paddingBottom="2dp">
+<TextView android:id="@+id/name4" style="@style/AfaqWidgetText.Name" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="12dp" android:textAlignment="viewStart" android:gravity="start|center_vertical" android:autoSizeMinTextSize="10dp" android:autoSizeMaxTextSize="14dp" android:textSize="14dp"/>
+<TextView android:id="@+id/time4" style="@style/AfaqWidgetText.Time" android:layout_width="wrap_content" android:textSize="18dp"/>
+</LinearLayout>
+<LinearLayout android:id="@+id/cell5" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="4dp" android:background="@drawable/widget_cell" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingTop="2dp" android:paddingBottom="2dp">
+<TextView android:id="@+id/name5" style="@style/AfaqWidgetText.Name" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="12dp" android:textAlignment="viewStart" android:gravity="start|center_vertical" android:autoSizeMinTextSize="10dp" android:autoSizeMaxTextSize="14dp" android:textSize="14dp"/>
+<TextView android:id="@+id/time5" style="@style/AfaqWidgetText.Time" android:layout_width="wrap_content" android:textSize="18dp"/>
+</LinearLayout>
+</LinearLayout></LinearLayout>

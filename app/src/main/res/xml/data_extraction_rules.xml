@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+: cloud backup and phone-to-phone transfer of settings + prayer history. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="sharedpref" path="nur_prayer_settings.xml" />
+        <include domain="database" path="." />
+        <!-- afaq_personal.xml is intentionally outside this allowlist. -->
+    </cloud-backup>
+    <device-transfer>
+        <include domain="sharedpref" path="nur_prayer_settings.xml" />
+        <include domain="database" path="." />
+        <!-- afaq_personal.xml is intentionally outside this allowlist. -->
+    </device-transfer>
+</data-extraction-rules>

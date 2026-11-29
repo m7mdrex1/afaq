@@ -1,0 +1,18 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_dhikr_surface" android:orientation="vertical"
+    android:gravity="center" android:paddingLeft="12dp" android:paddingRight="12dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:gravity="center" android:orientation="vertical">
+        <TextView android:id="@+id/dhikr_words" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:autoSizeTextType="uniform" android:autoSizeMinTextSize="13dp" android:autoSizeMaxTextSize="22sp" android:autoSizeStepGranularity="1dp"
+            android:gravity="center" android:textDirection="rtl" android:textColor="#FFF6DF"
+            android:textSize="22sp" android:text="سُبْحَانَ اللَّهِ" />
+        <TextView android:id="@+id/dhikr_meaning" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10dp" android:autoSizeMaxTextSize="13sp" android:autoSizeStepGranularity="1dp"
+            android:gravity="center" android:textColor="#BED5CF" android:textSize="13sp" />
+    </LinearLayout>
+    <TextView android:id="@+id/dhikr_next" android:layout_width="match_parent" android:layout_height="48dp"
+        android:gravity="center" android:textColor="#98ECD0" android:textStyle="bold"
+        android:textSize="14sp" android:text="@string/home_dhikr_next" />
+</LinearLayout>
